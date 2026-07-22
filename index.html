@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Progbox — Programmation cross-training clé en main pour votre salle de sport</title>
+<meta name="description" content="La programmation cross-training clé en main pour votre box ou salle de sport : échauffement + skill + WOD, 6 jours par semaine, testée en box. Essai gratuit 1 mois.">
+<link rel="canonical" href="https://www.progbox.fr/">
+<meta property="og:title" content="Progbox — Programmation cross-training clé en main">
+<meta property="og:description" content="Gagnez des heures chaque semaine : une programmation complète, testée en box, prête à afficher dans votre salle. Essai gratuit 1 mois.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.progbox.fr/">
+<meta property="og:image" content="https://www.progbox.fr/assets/logo.png">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Progbox — Programmation cross-training pour salles de sport",
+  "description": "Programmation générale sur 6 jours pour box et salles de cross-training : échauffement, skill et WOD quotidiens, testés en box, prêts à afficher.",
+  "brand": {"@type": "Brand", "name": "Progbox"},
+  "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.progbox.fr/"
+  }
+}
+</script>
+<style>
+  :root{
+    --noir:#0d0d0d;
+    --blanc:#ffffff;
+    --gris:#f4f4f4;
+    --gris-txt:#555;
+    --accent:#0d0d0d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    color:var(--noir);
+    background:var(--blanc);
+    line-height:1.6;
+  }
+  img{max-width:100%;height:auto;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+
+  /* ===== NAV ===== */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:var(--blanc);
+    border-bottom:2px solid var(--noir);
+  }
+  .nav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:12px 24px;max-width:1080px;margin:0 auto;
+  }
+  .nav-logo{font-weight:900;font-size:1.3rem;letter-spacing:.08em;text-decoration:none;color:var(--noir);}
+  .nav-links{display:flex;gap:22px;align-items:center;}
+  .nav-links a:not(.btn){color:var(--noir);text-decoration:none;font-weight:600;font-size:.92rem;}
+  .nav-links a:not(.btn):hover{text-decoration:underline;}
+  .btn{
+    display:inline-block;
+    background:var(--noir);color:var(--blanc);
+    padding:13px 28px;border:2px solid var(--noir);
+    font-weight:800;font-size:1rem;letter-spacing:.04em;
+    text-decoration:none;text-transform:uppercase;
+    transition:all .15s ease;
+  }
+  .btn:hover{background:var(--blanc);color:var(--noir);}
+  .btn-inverse{background:var(--blanc);color:var(--noir);}
+  .btn-inverse:hover{background:var(--noir);color:var(--blanc);}
+  .nav-links .btn{padding:9px 18px;font-size:.85rem;}
+  @media(max-width:640px){.nav-links a:not(.btn){display:none;}}
+
+  /* ===== HERO ===== */
+  header{
+    text-align:center;
+    padding:64px 24px 72px;
+  }
+  header .logo{max-width:min(520px,88vw);margin:0 auto 28px;display:block;}
+  header h1{
+    font-size:clamp(1.9rem,5vw,3.2rem);
+    font-weight:900;line-height:1.15;letter-spacing:-.01em;
+    max-width:820px;margin:0 auto 20px;
+    text-transform:uppercase;
+  }
+  header p.sub{
+    font-size:clamp(1.05rem,2.5vw,1.3rem);
+    color:var(--gris-txt);max-width:640px;margin:0 auto 36px;
+  }
+  .hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+  .hero-note{margin-top:14px;font-size:.9rem;color:var(--gris-txt);}
+
+  /* ===== BANDE ===== */
+  .bande{
+    background:var(--noir);color:var(--blanc);
+    padding:18px 24px;text-align:center;
+    font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    font-size:clamp(.85rem,2vw,1.05rem);
+  }
+
+  /* ===== SECTIONS ===== */
+  section{padding:72px 0;}
+  section.alt{background:var(--gris);}
+  .kicker{
+    display:inline-block;
+    background:var(--noir);color:var(--blanc);
+    font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    padding:4px 12px;margin-bottom:18px;
+  }
+  h2{
+    font-size:clamp(1.5rem,3.5vw,2.2rem);
+    font-weight:900;text-transform:uppercase;letter-spacing:-.01em;
+    margin-bottom:14px;line-height:1.2;
+  }
+  .lead{color:var(--gris-txt);font-size:1.08rem;max-width:640px;margin-bottom:40px;}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;}
+  .card{
+    background:var(--blanc);
+    border:2px solid var(--noir);
+    padding:28px 24px;
+  }
+  section:not(.alt) .card{background:var(--gris);border-color:var(--noir);}
+  .card h3{font-size:1.05rem;font-weight:800;text-transform:uppercase;margin-bottom:10px;letter-spacing:.03em;}
+  .card p{font-size:.95rem;color:var(--gris-txt);}
+  .card .num{
+    font-size:2rem;font-weight:900;display:block;margin-bottom:8px;
+  }
+
+  /* ===== SEMAINE TYPE ===== */
+  .semaine{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:8px;}
+  .jour{
+    border:2px solid var(--noir);padding:16px 14px;background:var(--blanc);
+  }
+  .jour b{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;}
+  .jour span{font-size:.85rem;color:var(--gris-txt);}
+
+  /* ===== PRICING ===== */
+  .prix-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:760px;margin:0 auto;}
+  .prix-card{
+    border:2px solid var(--noir);padding:36px 30px;text-align:center;background:var(--blanc);
+    display:flex;flex-direction:column;
+  }
+  .prix-card.star{background:var(--noir);color:var(--blanc);position:relative;}
+  .badge{
+    position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+    background:var(--blanc);color:var(--noir);border:2px solid var(--noir);
+    font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    padding:4px 14px;white-space:nowrap;
+  }
+  .prix-card h3{font-size:1.1rem;font-weight:800;text-transform:uppercase;margin-bottom:6px;}
+  .prix{font-size:3rem;font-weight:900;line-height:1;margin:18px 0 4px;}
+  .prix small{font-size:1rem;font-weight:600;}
+  .prix-sub{font-size:.85rem;opacity:.75;margin-bottom:22px;}
+  .prix-card ul{list-style:none;text-align:left;margin:0 auto 28px;font-size:.93rem;max-width:260px;flex:1;}
+  .prix-card ul li{padding:6px 0 6px 26px;position:relative;}
+  .prix-card ul li::before{content:"✓";position:absolute;left:0;font-weight:900;}
+  .prix-note{text-align:center;margin-top:26px;font-size:.9rem;color:var(--gris-txt);}
+
+  /* ===== QUI ===== */
+  .qui{display:flex;gap:36px;align-items:flex-start;flex-wrap:wrap;}
+  .qui-txt{flex:1;min-width:280px;}
+
+  /* ===== FOOTER ===== */
+  footer{
+    background:var(--noir);color:var(--blanc);
+    padding:56px 24px 40px;text-align:center;
+  }
+  footer .flogo{font-weight:900;font-size:1.6rem;letter-spacing:.1em;margin-bottom:8px;}
+  footer .ftag{opacity:.7;font-size:.9rem;margin-bottom:28px;}
+  footer a{color:var(--blanc);font-weight:600;}
+  .fcontact{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-bottom:32px;font-size:.98rem;}
+  .legal{opacity:.45;font-size:.78rem;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#">PROGBOX</a>
+    <div class="nav-links">
+      <a href="#quoi">La prog</a>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#tarifs">Tarifs</a>
+      <a class="btn" href="https://train.strivee.app/p/progbox" target="_blank" rel="noopener">Essai gratuit</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <img class="logo" src="assets/logo-wide.png" alt="Progbox — General Programming" width="520">
+  <h1>La programmation clé en main pour votre salle de sport</h1>
+  <p class="sub">Échauffement, skill et WOD chaque jour, 6 jours sur 7. Conçue par des coachs, testée en box, prête à afficher. Vous n'avez plus qu'à coacher.</p>
+  <div class="hero-ctas">
+    <a class="btn" href="https://train.strivee.app/p/progbox" target="_blank" rel="noopener">Essayer gratuitement 1 mois</a>
+    <a class="btn btn-inverse" href="#quoi">Découvrir la prog</a>
+  </div>
+  <p class="hero-note">Sans engagement · 1er mois offert</p>
+</header>
+
+<div class="bande">Conçue par des coachs &nbsp;•&nbsp; Testée en box &nbsp;•&nbsp; Prête à afficher &nbsp;•&nbsp; Sans engagement</div>
+
+<section id="quoi">
+  <div class="wrap">
+    <span class="kicker">Progbox, c'est quoi ?</span>
+    <h2>Une programmation générale, simple et efficace</h2>
+    <p class="lead">Pensée pour les box et les salles qui proposent du cross-training avec haltérophilie. Chaque séance est lisible en 10 secondes et directement affichable pour vos coachs et vos adhérents.</p>
+    <div class="cards">
+      <div class="card"><h3>6 jours par semaine</h3><p>Une séance complète par jour : échauffement générique, un skill et un WOD. La structure est constante, vos coachs s'y retrouvent immédiatement.</p></div>
+      <div class="card"><h3>Conçue par des coachs</h3><p>Une programmation construite sur le terrain, pas derrière un bureau. Équilibrée sur la semaine : haltéro, gym, cardio, force.</p></div>
+      <div class="card"><h3>Testée en amont</h3><p>Chaque séance est testée dans notre box par des athlètes de tous niveaux avant de vous être livrée. Zéro mauvaise surprise le jour J.</p></div>
+      <div class="card"><h3>Adaptée à toutes les salles</h3><p>Box affiliées, salles de cross-training, studios : la prog s'adapte à votre matériel et se scale pour tous vos adhérents.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="pourquoi">
+  <div class="wrap">
+    <span class="kicker">Pourquoi Progbox ?</span>
+    <h2>Récupérez des heures chaque semaine</h2>
+    <p class="lead">Programmer, c'est 4 à 5 heures par semaine. Multipliez par le nombre de coachs qui s'en mêlent, et vous mesurez le vrai coût de votre prog maison.</p>
+    <div class="cards">
+      <div class="card"><span class="num">⏱</span><h3>Gagnez du temps</h3><p>Plus de programmation à écrire ni à corriger. Vous récupérez vos soirées, vos coachs se concentrent sur le coaching.</p></div>
+      <div class="card"><span class="num">🧭</span><h3>Harmonisez vos séances</h3><p>Fini les progs différentes selon le coach du jour. Une seule ligne directrice, une expérience cohérente pour vos adhérents.</p></div>
+      <div class="card"><span class="num">🔥</span><h3>Fidélisez vos adhérents</h3><p>Une expérience variée, ludique et efficiente, semaine après semaine. Vos membres progressent et restent.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="comment">
+  <div class="wrap">
+    <span class="kicker">Comment ça marche ?</span>
+    <h2>Opérationnel en 5 minutes</h2>
+    <div class="cards">
+      <div class="card"><span class="num">1</span><h3>Abonnez-vous</h3><p>Un abonnement mensuel, sans engagement. Le premier mois est offert pour tester en conditions réelles.</p></div>
+      <div class="card"><span class="num">2</span><h3>Recevez vos semaines</h3><p>Retrouvez chaque semaine votre programmation complète sur Strivee, l'app qui héberge la prog.</p></div>
+      <div class="card"><span class="num">3</span><h3>Affichez et coachez</h3><p>Affichez la séance du jour dans votre salle ou partagez-la à vos coachs. C'est tout.</p></div>
+    </div>
+    <br>
+    <span class="kicker">Une semaine type</span>
+    <div class="semaine">
+      <div class="jour"><b>Chaque jour</b><span>Échauffement générique</span></div>
+      <div class="jour"><b>+ Skill</b><span>Technique : haltéro, gym…</span></div>
+      <div class="jour"><b>+ WOD</b><span>Le cœur de séance du jour</span></div>
+      <div class="jour"><b>× 6 jours</b><span>Semaine équilibrée et variée</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="tarifs">
+  <div class="wrap">
+    <span class="kicker">Tarif</span>
+    <h2 style="text-align:center;">Un prix simple, sans engagement</h2>
+    <p class="lead" style="text-align:center;margin-left:auto;margin-right:auto;">Moins que le prix d'un seul abonnement adhérent, pour libérer des heures de coaching chaque semaine.</p>
+    <div class="prix-grid" style="max-width:420px;">
+      <div class="prix-card star">
+        <span class="badge">Prix garanti à vie pour votre salle</span>
+        <h3>Votre salle, toute la prog</h3>
+        <div class="prix">49 €<small>/mois</small></div>
+        <div class="prix-sub">le 1er mois est offert</div>
+        <ul>
+          <li>1 mois d'essai gratuit</li>
+          <li>Programmation 6 jours / semaine</li>
+          <li>Échauffement + skill + WOD</li>
+          <li>Accès Strivee pour votre salle</li>
+          <li>Sans engagement — arrêtez quand vous voulez</li>
+        </ul>
+        <a class="btn btn-inverse" href="https://train.strivee.app/p/progbox" target="_blank" rel="noopener">Essayer gratuitement</a>
+      </div>
+    </div>
+    <p class="prix-note">Un seul tarif, tout inclus, pour toute votre salle — quel que soit le nombre d'adhérents ou de coachs.</p>
+  </div>
+</section>
+
+<section id="qui">
+  <div class="wrap">
+    <div class="qui">
+      <div class="qui-txt">
+        <span class="kicker">Qui est derrière Progbox ?</span>
+        <h2>Des coachs, pas des vendeurs de PDF</h2>
+        <p class="lead" style="margin-bottom:16px;">Progbox est née dans notre box : la programmation que nous vendons est celle que nous coachons chaque jour à nos propres adhérents. Chaque séance est passée entre les mains de nos athlètes — débutants comme confirmés — avant d'arriver chez vous.</p>
+        <p style="color:var(--gris-txt);">Une question ? Une hésitation ? On répond à tous les messages.</p>
+        <br>
+        <a class="btn" href="mailto:contact@progbox.fr">Nous écrire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="flogo">PROGBOX</div>
+  <div class="ftag">General Programming — la prog clé en main pour votre salle</div>
+  <div class="fcontact">
+    <a href="mailto:contact@progbox.fr">contact@progbox.fr</a>
+    <a href="https://www.instagram.com/progbox_" target="_blank" rel="noopener">Instagram — @progbox_</a>
+    <a href="https://train.strivee.app/p/progbox" target="_blank" rel="noopener">Progbox sur Strivee</a>
+  </div>
+  <div class="legal">© 2026 Progbox — progbox.fr · Tous droits réservés</div>
+</footer>
+
+</body>
+</html>
