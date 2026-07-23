@@ -105,9 +105,8 @@
   }
 
   /* ===== PHOTOS ===== */
-  .photos{display:grid;grid-template-columns:3fr 2fr;gap:0;}
-  .photos img{width:100%;height:400px;object-fit:cover;display:block;filter:grayscale(1);}
-  @media(max-width:640px){.photos img{height:220px;}}
+  .photos img, .photo-strip img{width:100%;height:400px;object-fit:cover;display:block;filter:grayscale(1);}
+  @media(max-width:640px){.photos img, .photo-strip img{height:220px;}}
   .qui-img{flex:1;min-width:280px;}
   .qui-img img{width:100%;border:2px solid var(--noir);display:block;filter:grayscale(1);}
 
@@ -215,7 +214,6 @@
 
 <div class="photos">
   <img src="assets/photo-wod.jpg" alt="Athlètes en plein WOD avec haltères" loading="lazy">
-  <img src="assets/photo-erg.jpg" alt="Séance de rameur en cours collectif" loading="lazy">
 </div>
 
 <section id="quoi">
@@ -244,6 +242,10 @@
     </div>
   </div>
 </section>
+
+<div class="photo-strip">
+  <img src="assets/photo-erg.jpg" alt="Séance de rameur en cours collectif" loading="lazy">
+</div>
 
 <section id="comment">
   <div class="wrap">
