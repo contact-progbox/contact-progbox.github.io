@@ -104,6 +104,13 @@
     font-size:clamp(.85rem,2vw,1.05rem);
   }
 
+  /* ===== PHOTOS ===== */
+  .photos{display:grid;grid-template-columns:3fr 2fr;gap:0;}
+  .photos img{width:100%;height:400px;object-fit:cover;display:block;filter:grayscale(1);}
+  @media(max-width:640px){.photos img{height:220px;}}
+  .qui-img{flex:1;min-width:280px;}
+  .qui-img img{width:100%;border:2px solid var(--noir);display:block;filter:grayscale(1);}
+
   /* ===== SECTIONS ===== */
   section{padding:72px 0;}
   section.alt{background:var(--gris);}
@@ -206,6 +213,11 @@
 
 <div class="bande">Conçue par des coachs &nbsp;•&nbsp; Testée en box &nbsp;•&nbsp; Prête à afficher &nbsp;•&nbsp; Sans engagement</div>
 
+<div class="photos">
+  <img src="assets/photo-wod.jpg" alt="Athlètes en plein WOD avec haltères" loading="lazy">
+  <img src="assets/photo-erg.jpg" alt="Séance de rameur en cours collectif" loading="lazy">
+</div>
+
 <section id="quoi">
   <div class="wrap">
     <span class="kicker">Progbox, c'est quoi ?</span>
@@ -288,6 +300,9 @@
         <p style="color:var(--gris-txt);">Une question ? Une hésitation ? On répond à tous les messages.</p>
         <br>
         <a class="btn" href="mailto:contact@progbox.fr">Nous écrire</a>
+      </div>
+      <div class="qui-img">
+        <img src="assets/photo-coach.jpg" alt="Briefing de séance : le coach explique le WOD au groupe" loading="lazy">
       </div>
     </div>
   </div>
